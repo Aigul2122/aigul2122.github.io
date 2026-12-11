@@ -1,0 +1,1 @@
+var e={"Lab Report":`Анализы`,Imaging:`Снимки`,"Visit Summary":`Приём врача`,Prescription:`Рецепт`,Other:`Другое`},t={lab:`Анализ крови`,visit:`Приём врача`,imaging:`Снимок`,medication:`Лекарство`,vaccination:`Прививка`};export{t as n,e as t};
