@@ -1,0 +1,1 @@
+import{o as e}from"./useStore-D2cN6CFG.js";import{Ct as t}from"./index-C9ynZ23w.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};
