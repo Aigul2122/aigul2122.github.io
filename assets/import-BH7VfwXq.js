@@ -1,0 +1,1 @@
+import{Gt as e,Vt as t}from"./index-CaHzAJrR.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};
