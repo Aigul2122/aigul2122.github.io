@@ -1,1 +1,0 @@
-import{Bt as e,It as t}from"./index-uk_aY3xW.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};
