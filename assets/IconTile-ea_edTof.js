@@ -1,1 +1,0 @@
-import{ln as e}from"./index-BqGJNGmN.js";var t=e();function n({icon:e,tint:n,size:r=32,radius:i=8}){let a=Math.round(r*.56);return(0,t.jsx)(`span`,{className:`flex items-center justify-center shrink-0`,style:{width:r,height:r,background:n,color:`white`,borderRadius:i},children:(0,t.jsx)(e,{size:a,strokeWidth:2.25})})}export{n as t};
