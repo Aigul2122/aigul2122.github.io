@@ -1,0 +1,1 @@
+var e=[`active`,`resolved`,`chronic`],t={active:`Активный`,resolved:`Завершён`,chronic:`Хронический`},n={active:`var(--ios-blue)`,resolved:`var(--ios-green)`,chronic:`var(--ios-orange)`};export{t as n,n as r,e as t};
