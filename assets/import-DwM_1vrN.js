@@ -1,0 +1,1 @@
+import{an as e,tn as t}from"./index-DiT4gZk1.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};
