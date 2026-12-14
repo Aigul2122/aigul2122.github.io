@@ -1,1 +1,0 @@
-import{Zt as e,tn as t}from"./index-BuIAY7fr.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as component};
