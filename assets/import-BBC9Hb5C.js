@@ -1,1 +1,0 @@
-import{Jt as e,Qt as t}from"./index-GiZrtcUt.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as component};
