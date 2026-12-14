@@ -1,0 +1,1 @@
+import{fn as e,hn as t}from"./index-CFaXRwOj.js";import{t as n}from"./voice-inbox-a9jl17yb.js";var r=t(e(),1);function i(){let[e,t]=(0,r.useState)([]);return(0,r.useEffect)(()=>{let e=()=>t(n());return e(),window.addEventListener(`mms-voice-outbox`,e),()=>window.removeEventListener(`mms-voice-outbox`,e)},[]),e}export{i as t};
