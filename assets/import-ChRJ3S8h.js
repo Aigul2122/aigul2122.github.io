@@ -1,1 +1,0 @@
-import{en as e,in as t}from"./index-U8Bb-2Fk.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as component};
