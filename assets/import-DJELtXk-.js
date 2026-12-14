@@ -1,0 +1,1 @@
+import{Qt as e,nn as t}from"./index-KfRwAqfR.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as component};
