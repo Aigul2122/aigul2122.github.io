@@ -1,0 +1,1 @@
+import{y as e}from"./index-CSXvTace.js";var t=e(`circle-dot`,[[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}],[`circle`,{cx:`12`,cy:`12`,r:`1`,key:`41hilf`}]]),n=[`active`,`resolved`,`chronic`],r={active:`Активный`,resolved:`Завершён`,chronic:`Хронический`},i={active:`var(--ios-blue)`,resolved:`var(--ios-green)`,chronic:`var(--ios-orange)`};export{t as i,r as n,i as r,n as t};

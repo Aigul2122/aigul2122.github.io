@@ -1,1 +1,0 @@
-import{cn as e,in as t}from"./index-DrEdDNEH.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};
